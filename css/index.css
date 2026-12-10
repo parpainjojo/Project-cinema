@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0 1rem 2rem;
+  background: #111;
+  color: #eee;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+nav a {
+  color: #f5c518;
+  text-decoration: none;
+}
+
+.liste-films {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.carte-film {
+  background: #1e1e1e;
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+
+.carte-film img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.carte-film a {
+  color: #f5c518;
+}
