@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0 1rem 2rem;
+  background: #111;
+  color: #eee;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+nav a {
+  color: #f5c518;
+  text-decoration: none;
+}
+
+#detail {
+  max-width: 700px;
+}
+
+#poster {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #f5c518;
+  margin-bottom: 0.25rem;
+}
+
+.cache {
+  display: none;
+}
