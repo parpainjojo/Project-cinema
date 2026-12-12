@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cinéma – Recherche</title>
   <link rel="stylesheet" href="css/search.css">
+  <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script> <!-- pour utiliser _.debounce -->
+  <script type="module" src="js/search.js"></script>
 </head>
 <body>
   <header>
@@ -16,9 +18,10 @@
 
   <main>
     <h1>Rechercher un film</h1>
+    <input id="recherche" type="text" placeholder="Titre d'un film (en anglais)" aria-label="Rechercher un film" autocomplete="off">
+    <p id="message"></p>
     <section id="liste-films" class="liste-films"></section>
+    <button id="charger-plus" type="button" class="cache">Charger plus de résultats</button>
   </main>
-
-  <script type="module" src="js/search.js"></script>
 </body>
 </html>
