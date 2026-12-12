@@ -1,23 +1,25 @@
-<html>
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cinéma App</title>
-    <script type="module" src="js/index.js"></script>
-    <link rel="stylesheet" href="css/index.css">
-  </head>
-  <body>
-    <header>
-      <nav>
-        <ul>
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="search.html">Recherche</a></li>
-        </ul>
-      </nav>
-    </header>
-      <main>
-        <h1>Films à l'affiche</h1>
-        <section id="liste-films" class="liste-films"></section>
-      </main>
-  </body>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinéma – À l'affiche</title>
+  <link rel="stylesheet" href="css/index.css">
+  <script type="module" src="js/index.js"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="search.html">Recherche</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Films à l'affiche</h1>
+    <section id="liste-films" class="liste-films"></section>
+    <p id="message"></p>
+    <button id="charger-plus" type="button">Charger plus de films de 2024</button>
+  </main>
+</body>
 </html>
