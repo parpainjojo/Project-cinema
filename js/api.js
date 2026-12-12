@@ -39,7 +39,10 @@ export async function rechercherFilms(texte, page, annee) {
   }
   const data = await reponse.json();
   if (data.Response === "False") {
-    return { films: [], total: 0 };
+    if (data.Error === "Movie not found!") {
+      return { films: [], total: 0 };
+    }
+    throw new Error(data.Error);
   }
   return { films: data.Search, total: Number(data.totalResults) };
 }
