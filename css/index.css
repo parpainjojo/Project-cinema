@@ -2,8 +2,8 @@ body {
   font-family: Arial, sans-serif;
   margin: 0;
   padding: 0 1rem 2rem;
-  background: #111;
-  color: #eee;
+  background: #1b1530;
+  color: #f3eefc;
 }
 
 nav {
@@ -13,8 +13,14 @@ nav {
 }
 
 nav a {
-  color: #f5c518;
+  color: #ff4f8b;
   text-decoration: none;
+  font-weight: bold;
+}
+
+h1 {
+  border-left: 6px solid #ff4f8b;
+  padding-left: 0.75rem;
 }
 
 .liste-films {
@@ -24,9 +30,14 @@ nav a {
 }
 
 .carte-film {
-  background: #1e1e1e;
+  background: #271f45;
+  border: 1px solid #3d3270;
   border-radius: 8px;
   padding: 0.75rem;
+}
+
+.carte-film:hover {
+  border-color: #ff4f8b;
 }
 
 .carte-film img {
@@ -37,7 +48,7 @@ nav a {
 }
 
 .carte-film a {
-  color: #f5c518;
+  color: #ff4f8b;
 }
 
 #charger-plus {
@@ -45,7 +56,8 @@ nav a {
   margin: 1.5rem auto;
   padding: 0.7rem 1.5rem;
   font-size: 1rem;
-  background: #f5c518;
+  background: #ff4f8b;
+  color: #1b1530;
   border: none;
   border-radius: 6px;
   cursor: pointer;
@@ -53,4 +65,8 @@ nav a {
 
 #message {
   text-align: center;
+}
+
+.cache {
+  display: none;
 }
